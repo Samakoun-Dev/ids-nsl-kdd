@@ -23,6 +23,15 @@ Jeu de données **NSL-KDD** (version corrigée de KDD'99) :
 5. **Évaluation** : accuracy, précision, rappel, F1-score, matrices de confusion
 
 ![Pipeline](docs/pipeline.png)
+```mermaid
+flowchart LR
+    A["Lecture des données<br/>(KDDTrain+)"] --> B["Encodage<br/>(LabelEncoder)"]
+    B --> C["Normalisation<br/>(StandardScaler)"]
+    C --> D["Découpage<br/>80 % / 20 %"]
+    D --> E["Entraînement<br/>RF · KNN · SVM · MLP"]
+    E --> F["Évaluation<br/>accuracy, F1, matrices"]
+    E --> G["Interface Tkinter"]
+```
 
 ## Résultats
 Mesures sur un échantillon de 1 500 connexions :
