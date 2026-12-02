@@ -22,7 +22,6 @@ Jeu de données **NSL-KDD** (version corrigée de KDD'99) :
 4. **Modèles** : Random Forest (100 arbres), KNN (k=5), SVM (noyau RBF), MLP (1 couche de 100 neurones)
 5. **Évaluation** : accuracy, précision, rappel, F1-score, matrices de confusion
 
-![Pipeline](docs/pipeline.png)
 ```mermaid
 flowchart LR
     A["Lecture des données<br/>(KDDTrain+)"] --> B["Encodage<br/>(LabelEncoder)"]
